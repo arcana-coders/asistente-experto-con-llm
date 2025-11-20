@@ -1,0 +1,48 @@
+# Capalsa RAG Configuration
+
+# Directories
+directories:
+  pdf_source: "retrasados"
+  chroma_db: "data/chromadb"
+
+# Ollama Configuration
+ollama:
+  base_url: "http://localhost:11434"
+  embedding_model: "nomic-embed-text"
+  default_llm: "llama3.1:8b"  # Modelo por defecto
+  llm_models:
+    - "llama3.1:8b"
+    - "mistral:7b"
+    - "qwen3:4b"
+    - "qwen3:8b"
+    - "deepseek-r1:8b"
+    - "gpt-oss:20b"
+
+# Gemini Configuration
+# NOTA: gemini-2.5-flash es el modelo correcto (verificado a fecha: 2025-11-16)
+# Tenemos permiso y créditos para usar este modelo
+gemini:
+  model: "gemini-2.5-flash"
+  temperature: 0.7
+
+# ChromaDB Configuration
+chromadb:
+  collection_name: "dhl_shipments"
+  distance_metric: "cosine"
+
+# PDF Processing
+pdf_processing:
+  chunk_size: 1000
+  chunk_overlap: 200
+  extract_images: false
+
+# Query Configuration
+query:
+  top_k: 5  # Number of chunks to retrieve
+  temperature: 0.7
+  max_tokens: 2000
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

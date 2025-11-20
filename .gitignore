@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# ChromaDB (base de datos vectorial - no subir)
+data/chromadb/
+data/chromadb/*
+!data/chromadb/.gitkeep
+
+# PDFs DHL (datos privados de clientes - no subir)
+retrasados/
+retrasados/**/*
+!retrasados/.gitkeep
+
+# Imágenes de productos Amazon (screenshots privados - no subir)
+info-productos/
+info-productos/**/*
+!info-productos/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+test_*.json
+test_*.py
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Claude/AI artifacts
+.claude/
+CLAUDE.md
+claude.md
+INTEGRATION_SUMMARY.md
+
+# Archivos rotos o temporales
+=3.0.0
